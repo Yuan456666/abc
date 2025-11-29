@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《烬燃》- 第一期 第一版 · 论教</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "宋体", SimSun, "黑体", SimHei, serif;
+            background-color: #f8f5f0;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        /* 报头样式 */
+        .newspaper-header {
+            text-align: center;
+            border-bottom: 3px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        .newspaper-title {
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: 8px;
+            margin-bottom: 8px;
+            color: #222;
+        }
+        .newspaper-subtitle {
+            font-size: 18px;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+        }
+        .column-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d32f2f;
+            letter-spacing: 5px;
+            margin-top: 10px;
+        }
+        /* 文章容器 */
+        .articles-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            column-count: 2; /* 双栏布局，模拟报刊 */
+            column-gap: 40px;
+        }
+        /* 单篇文章样式 */
+        .article {
+            break-inside: avoid; /* 避免文章跨栏断裂 */
+            margin-bottom: 35px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #999;
+        }
+        .article:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        .article-title {
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #222;
+        }
+        .article-content {
+            font-size: 16px;
+            text-indent: 2em; /* 首行缩进2字符，符合中文排版 */
+            margin-bottom: 12px;
+        }
+        /* 引用样式 */
+        .quote {
+            font-style: italic;
+            color: #666;
+            padding: 0 10px;
+            border-left: 2px solid #999;
+            margin: 15px 0;
+        }
+        /* 页脚信息栏 */
+        .info-footer {
+            max-width: 1200px;
+            margin: 30px auto 0;
+            padding-top: 20px;
+            border-top: 2px solid #333;
+            text-align: center;
+        }
+        .real-time {
+            font-size: 17px;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        .author-contact {
+            font-size: 16px;
+            color: #555;
+            font-style: italic;
+        }
+        /* 响应式调整（手机端单栏） */
+        @media (max-width: 768px) {
+            .articles-container {
+                column-count: 1;
+            }
+            .newspaper-title {
+                font-size: 36px;
+                letter-spacing: 5px;
+            }
+            .article-title {
+                font-size: 20px;
+            }
+            .article-content {
+                font-size: 15px;
+            }
+            .real-time {
+                font-size: 15px;
+            }
+            .author-contact {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 报头 -->
+    <header class="newspaper-header">
+        <div class="newspaper-title">烬 燃</div>
+        <div class="newspaper-subtitle">第一期 · 第一版</div>
+        <div class="column-name">栏 目：论 教</div>
+    </header>
+
+    <!-- 文章容器 -->
+    <div class="articles-container">
+        <!-- 第一篇文章 -->
+        <article class="article">
+            <h2 class="article-title">点点星火 可成燎原</h2>
+            <div class="article-content">
+                机器的轰鸣声淹没了少年的朗读声，屏幕的蓝光遮盖了黑板上的粉笔字，标准化的答题卡抹去了思想迸发的火花。
+            </div>
+            <div class="article-content">
+                在二十一世纪的今天，教育这座本应培育人类自由全面发展的花园，正被资本的逻辑、异化的劳动和商品化的知识所侵蚀。教育从来不是超阶级的世外桃源。
+            </div>
+            <div class="quote">
+                《共产党宣言》中尖锐指出：“资产者唯恐灭亡的那种教育，对绝大多数人来说不过是把人训练成机器罢了。”
+            </div>
+            <div class="article-content">
+                这一论断在今天依然闪耀着真理的光芒。当代教育体系精密地将学生分类、筛选、塑造，最终输送到等级分明的劳动力市场中去。985、211与普通院校的森严等级，“素质教育”背后隐藏的文化资本壁垒，天价学区房与教育资源分配的高度不公，无不昭示着教育的阶级本质。
+            </div>
+            <div class="article-content">
+                知识被异化为商品，学校蜕变为知识工厂，学生被物化为人力资源，教师则沦为知识生产流水线上的操作工。当我们看到博士生为就业焦虑，大学生沉迷虚拟世界，中小学生背负沉重课业负担时，我们不得不承认：教育已经严重脱离了社会实践，脱离了人民群众的真实需要。
+            </div>
+            <div class="article-content">
+                在分数与排名的重压下，学生不是为探索真理而学习，而是为在残酷竞争中获胜而学习；不是为认识世界和改造世界而学习，而是为迎合市场需要而学习。从学生减负运动到教师待遇抗争，从教育公平请愿到课程内容质疑，教育的斗争从未停息。虽然分散，却蕴含着巨大的革命性能量。
+            </div>
+        </article>
+
+        <!-- 第二篇文章 -->
+        <article class="article">
+            <h2 class="article-title">浮浮虚言 自有人辩</h2>
+            <div class="article-content">
+                还记得前几年，当时要搞什么“双减”政策，不知道大家当时怎么看的，反正我是抱着一种积极的心态来看的，那时觉得好日子真的要来了，减负担；可，真的是这样嘛？
+            </div>
+            <div class="article-content">
+                上有政策，下有对策——取消晚自习？那好！规定：每晚“自愿”学习到10点，你不自愿，想回去玩？对不起，沉重的大门上了锁，密密麻麻的监控无时无刻不在盯着你，你不自愿自会有老师帮你“自愿”。
+            </div>
+            <div class="article-content">
+                全班一共40个人，如果每一个人都只考1分，那么同学们不就都有高中可以读了？这时候跳出了个“大聪明”：“如果我考2分的话是不是就说我成第一了？”于是越来越多的“大聪明”跳了出来，分数从1直线上升，为了达到目的于是大家开始了“内卷”。
+            </div>
+            <div class="article-content">
+                终于大家熬出头了，毕业来到了社会上。思考一下，我们的未来是什么？暗淡。刚毕业你信心满满，觉得自己能凭借着高学历人才这一标签获得一份高薪又不累的工作，可是现实却在告诉你，别白日做梦了！现在高学历送外卖的、干保洁的比比皆是。
+            </div>
+            <div class="article-content">
+                后来你做牛做马攒下来一些钱，该结婚生子了，接着巨大的房贷车贷找到了你，你每天起早贪黑和妻子一起经营这个小家，你的儿子也长大了该读书了。接着周而复始。
+            </div>
+        </article>
+
+        <!-- 第三篇文章 -->
+        <article class="article">
+            <h2 class="article-title">泱泱教育 怎奈虚言</h2>
+            <div class="article-content">
+                教育是一个国家最关键的东西，我们年轻一代都是祖国的未来与希望，可现在我们的实践能力越来越弱了。那些物化实验被老师用视频糊弄，我们学生的动手能力越来越差，只会去死记硬背一些知识点，学习反而成为了束缚我们的枷锁，真正学到一些正确的、有用的东西反而很难。
+            </div>
+            <div class="article-content">
+                应试教育不需要这些，不需要向市场负责，不需要向资本负责，只是向官员负责。
+            </div>
+            <div class="article-content">
+                一个故事：一群人在看电影时，如果第二排的人突然站起来了，导致了后面的人看不到了，于是后面的大家都被迫站了起来，这个时候我们仍然在看着电影，但是都在站着，有的甚至还会跳到凳子上面，周而复始又来一遍。但是，第一排的人们依然安稳地坐着，他们永远有着好的、舒服的座椅去享受电影。
+            </div>
+            <div class="article-content">
+                换到教育里去，公平？不存在的。
+            </div>
+            <div class="article-content">
+                以北大附中来作为一个典型，你可以自己去搜，他们不用刷题，不用补课，每年确实是有二三十人走进清华北大！其他省市的人才就是被这样挤走的。
+            </div>
+            <div class="article-content">
+                能在北京落户上学的是你普通人？看似是首都与地方的不平等，实际是贵族和人民间的不平等。同时地方上还有东西部不平等，大城市与小城市不平等，城乡不平等……
+            </div>
+        </article>
+
+        <!-- 第四篇文章 -->
+        <article class="article">
+            <h2 class="article-title">朗朗书声 怎似傀儡</h2>
+            <div class="article-content">
+                在初高中教育的广阔天地里，应试教育如同一片挥之不去的阴霾，沉甸甸地笼罩着莘莘学子和教育工作者。让我们走进一所普通的初高中校园去看看：清晨，阳光刚刚爬上教学楼的墙壁，教室里就已经传出朗朗读书声。然而，这读书声中似乎缺少了些许灵动与热情，更多的是机械的背诵。
+            </div>
+            <div class="article-content">
+                课间休息时，本应是孩子们放松身心、交流嬉戏的时刻，可不少学生仍埋头于书本和习题册之间，眼睛里满是疲惫与焦虑。课堂上，老师在讲台上滔滔不绝地讲解着考点，学生们则像一个个专注的听众，不停地记录着重点内容，思维被紧紧地束缚在考试大纲的框架内。
+            </div>
+            <div class="article-content">
+                这一切，都是应试教育下的典型场景。人的本质是一切社会关系的总和。教育本应是培养全面发展的人，使人在德、智、体、美、劳等各个方面得到和谐发展。但是应试教育却将人异化为应试的机器。
+            </div>
+            <div class="article-content">
+                学生们的价值似乎仅仅取决于他们在考试中的成绩，他们的个性、创造力、实践能力等都被忽视。教育里，学生成为了分数的附庸。
+            </div>
+            <div class="article-content">
+                在应试教育中，那些来自富裕家庭的孩子往往能够享受到更好的教育资源，他们可以参加各种课外辅导班、聘请优秀的家教，从而在考试中更具优势。相反，贫困家庭的孩子由于经济条件限制，只能在有限的资源下艰难地应对考试。这种情况使得社会阶层之间的流动变得困难，不利于社会的公平公正发展。
+            </div>
+        </article>
+    </div>
+
+    <!-- 信息页脚（实时时间+作者联系） -->
+    <footer class="info-footer">
+        <div class="real-time" id="realTime"></div>
+        <div class="author-contact">作者：子润 | 联系：2665248530</div>
+    </footer>
+
+    <!-- 实时时间脚本 -->
+    <script>
+        // 更新实时时间函数
+        function updateRealTime() {
+            const now = new Date();
+            // 格式化日期：年-月-日 星期X
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            const weekDays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+            const weekDay = weekDays[now.getDay()];
+            // 格式化时间：时:分:秒（24小时制）
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            // 拼接显示内容
+            const timeStr = `${year}年${month}月${day}日 ${weekDay} ${hours}:${minutes}:${seconds}`;
+            document.getElementById('realTime').textContent = timeStr;
+        }
+        // 初始化调用+每秒更新
+        updateRealTime();
+        setInterval(updateRealTime, 1000);
+    </script>
+<audio controls autoplay loop>
+  <source src="guojige.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
