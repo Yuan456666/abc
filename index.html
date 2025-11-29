@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《烬燃》- 第二期 第一版 · 论己</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "宋体", SimSun, "黑体", SimHei, serif;
+            background-color: #f8f5f0;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        /* 报头样式 */
+        .newspaper-header {
+            text-align: center;
+            border-bottom: 3px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        .newspaper-title {
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: 8px;
+            margin-bottom: 8px;
+            color: #222;
+        }
+        .newspaper-subtitle {
+            font-size: 18px;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+        }
+        .column-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d32f2f;
+            letter-spacing: 5px;
+            margin-top: 10px;
+        }
+        /* 文章容器 */
+        .articles-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            column-count: 2; /* 双栏布局，延续往期风格 */
+            column-gap: 40px;
+        }
+        /* 单篇文章样式 */
+        .article {
+            break-inside: avoid; /* 避免文章跨栏断裂 */
+            margin-bottom: 35px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #999;
+        }
+        .article:last-child {
+            border-bottom: none; /* 最后一篇文章取消底部虚线 */
+            margin-bottom: 0;
+        }
+        .article-title {
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #222;
+        }
+        .article-content {
+            font-size: 16px;
+            text-indent: 2em; /* 首行缩进2字符，符合中文排版规范 */
+            margin-bottom: 12px;
+        }
+        /* 理论小学习样式（可单独标识） */
+        .theory-note {
+            background-color: #f0ebe6;
+            padding: 15px;
+            border-left: 3px solid #d32f2f;
+            margin-top: 10px;
+        }
+        /* 页脚信息栏 */
+        .info-footer {
+            max-width: 1200px;
+            margin: 30px auto 0;
+            padding-top: 20px;
+            border-top: 2px solid #333;
+            text-align: center;
+        }
+        .real-time {
+            font-size: 17px;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        .author-contact {
+            font-size: 16px;
+            color: #555;
+            font-style: italic;
+        }
+        /* 响应式调整（手机端单栏） */
+        @media (max-width: 768px) {
+            .articles-container {
+                column-count: 1;
+            }
+            .newspaper-title {
+                font-size: 36px;
+                letter-spacing: 5px;
+            }
+            .article-title {
+                font-size: 20px;
+            }
+            .article-content {
+                font-size: 15px;
+            }
+            .theory-note {
+                padding: 12px;
+            }
+            .real-time {
+                font-size: 15px;
+            }
+            .author-contact {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 报头：更新为“第二期第一版·论己” -->
+    <header class="newspaper-header">
+        <div class="newspaper-title">烬 燃</div>
+        <div class="newspaper-subtitle">第二期 · 第一版</div>
+        <div class="column-name">栏 目：论 己</div>
+    </header>
+
+    <!-- 文章容器：整合两个文档内容 + 理论小学习 -->
+    <div class="articles-container">
+        <!-- 第一篇文章：对应《别害怕 别吓倒.docx》 -->
+        <article class="article">
+            <h2 class="article-title">别害怕 别吓倒</h2>
+            <div class="article-content">
+                曾几何时，左派这个名字还不是陈词滥调、空泛烂腐的，当今网络上被冠以“网左”为名的，就是最好的证明。那些先生们指责着“网左”，在这些指责中，还出现了很多种声音。
+            </div>
+            <div class="article-content">
+                第一种便是“狂热的爱国主义者”，他们指责着“网左”不考虑实际情况，更重要的是，认为“网左”反对当今的“特色社会主义祖国”而感到“发狂”。第二种即是“理性的资产阶级自由主义者”，在这些先生见到网左时，便是阴阳怪气、嘲弄嘲讽；难怪这些先生会有如此态度，因为资产阶级自由派在百年前，就早已是社会民主工党的敌人。
+            </div>
+            <div class="article-content">
+                网上有很多人讨论网左，但没有一个人给出确切的定义。国族至上的粉红是网左，国际主义的左是网左，乃至凯恩斯主义者都可以是网左。我认为有必要分析一下网左的语义变化。
+            </div>
+            <div class="article-content">
+                “网左”一词的语义至少经历了三个阶段：第一个阶段是中性词，仅仅代表网络上的左派，并且强调对政治有所了解的人群；第二个阶段偏贬义，主要强调只在网络上说而不实践，这个阶段当然也包含了共趣（把共产主义相关作为一种消遣）的人群；第三个阶段则已经没有了明确的定义，因为其指代逐渐转向大众，但转向大众时，也没有人说清它究竟是什么——不光右人可以发左籍，任何人都能发左籍。
+            </div>
+            <div class="article-content">
+                如今对“网左”的指责更是陷入了无死角的苛责：不看书＝低能的网左，看书＝念经的网左；不实践＝口嗨的网左，实践＝疯狂的网左；没钱＝仇富想不劳而获的网左，有钱＝小资cosplay的网左；低学历＝上中专只会幻想的网左，高学历＝只会秀学历的做题家网左；想找对象＝骨压抑想找燕妮的网左，不找对象＝反婚反育想破坏稳定的网左；真左＝极端的网左，神友＝罕见的网左，兔友＝妥协的网左，朴友＝反串的网左，甚至纯路人＝潜在的网左。
+            </div>
+            <div class="article-content">
+                攻击“网左”是一件左右都喜闻乐见的事：右人攻击三种定义的网左，第一种定义的网左攻击第二种定义的网左。但最终，“网左”一词的污名化会反噬到第一种网左身上，因为众人并不区分究竟是哪一种“网左”。
+            </div>
+        </article>
+
+        <!-- 第二篇文章：对应《人民是创造历史的唯一动力.docx》 -->
+        <article class="article">
+            <h2 class="article-title">人民是创造历史的唯一动力</h2>
+            <div class="article-content">
+                马列毛主义者认为，英雄人物之所以能够在历史上起重大作用，从根本上来说，是因为他们代表了革命阶级和进步势力的利益，反映了人民群众的要求，因而得到人民群众的拥护和支持。任何英雄豪杰的力量，只能来自群众、反映群众的要求，缺少哪一个也不行。
+            </div>
+            <div class="article-content">
+                在阶级社会中，英雄人物是有阶级性的，超阶级的英雄是没有的。各个阶级都有自己的英雄观：在无产阶级和劳动群众看来，英雄人物只能是人民革命斗争中涌现出来，代表人民群众利益、符合历史发展方向，推动历史前进的杰出人物，这种英雄人物的出现，正是人民群众创造历史的表现；剥削阶级则把那些最能维护他们阶级私利和剥削制度的代表人物视为英雄。
+            </div>
+            <div class="article-content">
+                反动的统治阶级，绝不承认无产阶级英雄；无产阶级和劳动人民，也绝不把反动统治阶级的代表人物当作英雄。
+            </div>
+            <div class="article-content">
+                马列毛主义在理论上的胜利，使他的敌人不得不把自己伪装成马列毛主义者。真正的马列毛主义者，就是要高举马列毛主义伟大红旗，坚持人民史观，破除一切资产阶级修正主义的谬论，将社会主义革命进行到底。
+            </div>
+            <div class="article-content">
+                人民是创造历史的唯一动力，人民群众中有无穷的力量和智慧，任何妄图逆历史潮流而动者，必将被人民扫进历史的垃圾堆。人民必将获得彻底的解放，共产主义必将胜利！
+            </div>
+            <div class="article-content" style="font-weight: bold; text-align: center; text-indent: 0;">
+                人民史观万岁！
+            </div>
+        </article>
+
+        <!-- 理论小学习：劳动价值论 -->
+        <article class="article">
+            <h2 class="article-title">理论小学习：劳动是创造价值的源泉</h2>
+            <div class="article-content theory-note">
+                劳动价值论指出，劳动是创造价值的源泉。来看一个简单的例子：假设一位服装厂工人，每日10小时的劳动换来300元工资，而他在劳动中做出了20件总价为600元的衣服。那么，为什么他只能拿300元呢？
+            </div>
+            <div class="article-content theory-note">
+                我们可以这样划分这600元：20元用于工厂设备的损耗，130元是衣服的原料成本，300元作为工资维持工人基本生计，剩下的150元便是<strong>剩余价值</strong>——这部分额外价值完全由工人创造，本应扣除少量作为社会公共资金后全归工人所有，但资本家却将其占为己有，这个过程就叫做<strong>剥削</strong>。
+            </div>
+        </article>
+    </div>
+
+    <!-- 信息页脚：延续往期实时时间与作者信息 -->
+    <footer class="info-footer">
+        <div class="real-time" id="realTime"></div>
+        <div class="author-contact">作者：子润 | 联系：2665248530</div>
+    </footer>
+
+    <!-- 实时时间脚本：与往期功能一致 -->
+    <script>
+        function updateRealTime() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            const weekDays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+            const weekDay = weekDays[now.getDay()];
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            const timeStr = `${year}年${month}月${day}日 ${weekDay} ${hours}:${minutes}:${seconds}`;
+            document.getElementById('realTime').textContent = timeStr;
+        }
+        updateRealTime();
+        setInterval(updateRealTime, 1000);
+    </script>
+</body>
+</html>
+
